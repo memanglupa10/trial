@@ -1,0 +1,5 @@
+{
+  "name": "EvidenceFormApp",
+  "description": "A dynamic form application with text inputs, choices, and evidence (photo/video) upload capabilities with validation.",
+  "requestFramePermissions": []
+}
